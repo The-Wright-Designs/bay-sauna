@@ -18,11 +18,11 @@ export default function PriceListComponent() {
                 <div className="flex flex-col">
                   <div className="flex gap-5 py-3 border-b border-white/50">
                     <p className="w-[180px] shrink-0 text-beige">15 min</p>
-                    <p className="text-beige">R90</p>
+                    <p className="text-beige">R100</p>
                   </div>
                   <div className="flex gap-5 py-3 border-b border-white/50">
                     <p className="w-[180px] shrink-0 text-beige">30 min</p>
-                    <p className="text-beige">R120</p>
+                    <p className="text-beige">R160</p>
                   </div>
                 </div>
               </div>
@@ -31,8 +31,8 @@ export default function PriceListComponent() {
                   Private sessions
                 </p>
                 <div className="flex gap-5 py-3 border-b border-white/50">
-                  <p className="w-[180px] shrink-0 text-beige">30 min</p>
-                  <p className="text-beige">R650</p>
+                  <p className="w-[180px] shrink-0 text-beige">15 min</p>
+                  <p className="text-beige">R550</p>
                 </div>
               </div>
               <div className="flex flex-col gap-3 desktop:gap-0">
@@ -40,21 +40,9 @@ export default function PriceListComponent() {
                 <div className="flex flex-col">
                   <div className="flex gap-5 py-3 border-b border-white/50">
                     <p className="w-[180px] shrink-0 text-beige">
-                      5 x 30 min sessions
+                      10 x 15 min sessions
                     </p>
-                    <p className="text-beige">R500</p>
-                  </div>
-                  <div className="flex flex-col gap-3 py-3 border-b border-white/50 desktop:gap-2">
-                    <div className="flex gap-5">
-                      <p className="w-[180px] shrink-0 text-beige">
-                        Unlimited*
-                      </p>
-                      <p className="text-beige">R950</p>
-                    </div>
-                    <p className="italic text-[12px] text-beige">
-                      (*Valid for 30 days; non-transferrable from person to
-                      person)
-                    </p>
+                    <p className="text-beige">R900</p>
                   </div>
                 </div>
               </div>
